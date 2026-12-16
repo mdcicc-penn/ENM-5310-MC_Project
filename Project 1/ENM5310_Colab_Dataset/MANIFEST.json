@@ -1,0 +1,35 @@
+{
+  "source_cache": "Run23 chr19/chr20 GSM3271348/3271349 aligned cache",
+  "files": [
+    {
+      "file": "atac_raw_chr19_chr20_val7_val15_400bins_aligned.pkl",
+      "bytes": 192256165,
+      "sha256": "cf8540edcd7ffa57d9f674607b4f70f6d328cfefa242bbc8ed7027675db1d4b3"
+    },
+    {
+      "file": "enformer_embedding_catalog_chr19_chr20.json",
+      "bytes": 1094,
+      "sha256": "f720aa5eee911bf03762f63df9385ad51d727a5a764da36d3dac680e964eb3cb"
+    },
+    {
+      "file": "enformer_exact_index_chr19_chr20_2mb_multichr.pkl",
+      "bytes": 3245958,
+      "sha256": "6f9dd15399b1603cc50df21de8943ecf20a77e9b836d2acf50e41d040d46164e"
+    },
+    {
+      "file": "hic_cache_chr19_chr20_w100_coords.pkl",
+      "bytes": 72096164,
+      "sha256": "d187da00ee39cac336fbb0873b32f93a1908b641603d6aa231de264336e0269c"
+    },
+    {
+      "file": "rnaseq_raw_chr19_chr20_400bins_aligned.pkl",
+      "bytes": 96128165,
+      "sha256": "e5132984d58b35ecc2d34f8b95a19e1758b9dc90e8e40d72baf235dae70cf424"
+    },
+    {
+      "file": "sample_regions_chr19_chr20_2mb.pkl",
+      "bytes": 1442890,
+      "sha256": "48f99906923101334298ae4af6307c358e1c4426c86e57f7f518e285d3166a6b"
+    }
+  ]
+}

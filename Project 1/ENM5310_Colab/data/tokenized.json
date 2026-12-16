@@ -1,0 +1,19 @@
+{
+  "tokenizers": {
+    "rna": "birna",
+    "atac": "atacformer",
+    "hic": "hic_bpe"
+  },
+  "cache_dir": "/content/drive/My Drive/ENM5310_Colab_Dataset/data/Chr19_chr20_gsm3271348_3271349_cached",
+  "rows": 2,
+  "length": 64,
+  "artifacts": {
+    "rna": "/content/drive/My Drive/ENM5310_Colab_Dataset/data/2d6f5cdeae__rna__birna__n2.npz",
+    "atac": "/content/drive/My Drive/ENM5310_Colab_Dataset/data/2d6f5cdeae__atac__atacformer__uc6b9520f1236__n2.npz",
+    "hic": "/content/drive/My Drive/ENM5310_Colab_Dataset/data/2d6f5cdeae__hic__hic_bpe__n2.npz"
+  },
+  "atacformer_universe": {
+    "path": "/content/drive/MyDrive/ENM 5310/ENM5310_Colab/tokenization/ATAC/Atacformer/hg19_training/run23_hg19_universe.bed",
+    "sha256": "c6b9520f1236ee5f1e9f8e71819de14bc15c969332b7820a13d0c16f0d8aecde"
+  }
+}

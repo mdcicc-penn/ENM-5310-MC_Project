@@ -1,0 +1,6 @@
+rank,run_id,tokenizer,masker,encoder,decoder,seed,steps,device,final_loss
+1,12921923de6f,atacformer,scgpt,mae,mmvae,42,10,cpu,0.37466633319854736
+2,5f7889a1fe28,hic_motif,4m,mae,mmvae,42,10,cpu,0.37466633319854736
+3,ad4f25056ece,atac2grn,mae,mae,mmvae,42,10,cpu,0.37466633319854736
+4,f2a92b54b093,rope,mae,mae,mmvae,42,10,cpu,0.37466633319854736
+5,51bf041d41c6,rna,stm,mae,mmvae,42,10,cpu,0.3752664029598236
